@@ -1,0 +1,308 @@
+@import url('https://fonts.googleapis.com/css2?family=Dosis:wght@200..800&display=swap');
+
+:root{
+    --black :#000000;
+    --white: #FFFFFF;
+    --primaryText: #626161;
+    --btnPrimary: linear-gradient(130deg, rgba(199,80,253,1) 0%, rgba(106,31,249,1) 66%, rgba(90,10,241,1) 100%);
+    --btnPrimaryHover: linear-gradient(90deg, rgba(90,10,241,1) 0%, rgba(199,80,253,1) 66%, rgba(106,31,249,1) 100%);
+    --bgGradent: linear-gradient(90deg, rgba(3,22,109, 0.3) 0%, rgba(8,27,113,.5) 66%, rgba(10,7,103,.9) 100%);
+    --paddingNone: 0px;
+    --commonLink: #4E29B7;
+    --bgdark: #1E1439;
+    --light:#f9f9f9;
+  }
+
+
+*, html, body{
+    font-size: 1rem;
+    font-family: "Dosis", sans-serif;
+     -webkit-transition: all 0.3s ease-in-out;
+    -moz-transition: all 0.3s ease-in-out;
+    -o-transition: all 0.3s ease-in-out;
+    -ms-transition: all 0.3s ease-in-out;
+    transition: all 0.3s ease-in-out;
+    color: var(--primaryText);
+    font-style: normal;
+}
+
+html,body{
+    overflow-x: hidden;
+}
+
+p, h1, h2, h3, h4, h5, h5, h6, ul, li{
+    padding: 0;
+    margin: 0;
+    font-family: "Dosis", sans-serif;
+    list-style-type: none;
+    -webkit-transition: all 0.3s ease-in-out;
+    -moz-transition: all 0.3s ease-in-out;
+    -o-transition: all 0.3s ease-in-out;
+    -ms-transition: all 0.3s ease-in-out;
+    transition: all 0.3s ease-in-out;
+    
+}
+
+.section-padding{
+    padding: 50px 0;
+}
+
+h6{
+    font-size: 1rem!important;
+    font-weight: bold;
+    color: var(--black);
+}
+
+h5{
+    font-size: 1.5rem!important;
+    font-weight: normal;
+    color: var(--black);
+}
+h1{
+    font-size: 5rem!important;
+    font-weight: bold;
+    color: var(--black);
+}
+
+h2{
+    font-size: 3.53rem!important;
+    font-weight: bold;
+    color: var(--black);
+}
+h4{
+    font-size: 1.125rem!important;
+    font-weight: bold;
+    color: var(--black);
+}
+
+h3{
+    font-size: 2rem!important;
+    font-weight: bold;
+    color: var(--black);
+}
+
+img{
+    display: block;
+    max-width: 100%;
+}
+
+.header .navbar {
+    padding-top: var(--paddingNone);
+    padding-bottom: var(--paddingNone);
+}
+
+
+.inner-page {
+    margin-top: 70px;
+}
+
+body{
+    padding-top: 60px;
+}
+
+/*--Button css--*/
+/*-- header section start here--*/
+
+.header {
+    background: #FFCC01;
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    z-index: 99;
+    padding: 10px 0;
+}
+button.btn-close {
+    z-index: 9999;
+    position: absolute;
+    right: 50px;
+    top: 50px;
+    font-size: 50px;
+}
+div#staticBackdrop {
+    background: rgba(0,0,0,.6);
+}
+
+ul.menus li {
+    text-align: center;
+    margin: 30px;
+}
+
+ul.menus li a {
+    color: #fff;
+    text-align: center;
+    font-size: 40px;
+    font-weight: 500;
+}
+
+.header.sticky {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    z-index: 99;
+    background:var(--white);
+}
+.comp-logo {
+	padding: 0;
+	max-width: 26%;
+    font-weight: 800;
+}
+.header.sticky .comp-logo{
+    max-width: 16%;
+}
+/*--Navbar--*/
+.header .navbar .navbar-nav li{
+    padding: 0 10px;
+}
+
+.header .navbar .navbar-nav li .nav-link {
+    padding: 0.5rem 0.2rem!important;
+    color: var(--primaryText);
+    font-size: 1rem;
+    display: flex;
+    gap: 7px;
+    font-weight: 600;
+}
+
+.item.slide1{
+    background-size: cover!important;
+    background-position: cover!important;
+    height: 80vh!important;
+}
+
+.rounded{
+    border-radius: 10px!important;
+}
+
+.custom-card img{
+    border-radius: 10px 10px 0 0;
+}
+
+.custom-card:hover{
+    cursor: pointer;
+}
+
+.what-we-do{
+    background: rgba(0,0,0,.09);
+}
+
+.accordion h3 button{
+    font-weight: bold;
+    font-size: 22px;
+}
+
+.accordion h3 button::after{
+    display: none;
+}
+
+.accordion h3 button:focus{
+    box-shadow: none;
+}
+
+button.accordion-button svg {
+    width: 20px;
+    margin-right: 14px;
+}
+
+.impact{
+    background: url('../images/service-bg.jpg') no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.btn svg{
+    width: 18px;
+}
+
+.impact h3 {
+    font-size: 90px!important;
+    font-weight: bold;
+    margin-top: 50px;
+}
+
+.impact h6 {
+    font-size:2rem!important;
+    font-weight: bold;
+}
+
+
+.impact ul{
+    column-gap: 20px;
+    row-gap: 30px;
+}
+
+.impact ul li {
+    width: 31%;
+}
+
+.impact-box {
+    
+    background: #fff;
+    border-radius: 15px;
+    padding: 20px;
+    row-gap: 10px;
+    box-shadow: 0 0 5px rgba(0,0,0,.2);
+}
+
+.impact-box svg{
+    width: 50px;
+}
+
+.impact-box svg path{
+    color: #FFCC01;
+}
+
+.iner-page .main-carousel .item{
+    height: 40vh!important;
+    display: flex;
+    align-items: center;
+}
+
+.card{
+    overflow: hidden;
+}
+
+.card:hover{
+    background: lightyellow;
+    box-shadow: 0 0 5px rgba(0,0,0,.2);
+    cursor: pointer;
+}
+
+.card:hover img{
+    transform: scale(1.03);
+}
+
+h3 .text-danger {
+    font-size: 2rem;
+    padding: 0 10px;
+}
+
+.donor-lg{
+    border: 1px solid #FFCC01;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.donor p{
+    margin-bottom: 10px;
+    margin-top: 20px;
+}
+
+.donor h4{
+    margin-top: 20px;
+}
+
+button.accordion-button {
+    color: #000!important;
+    font-weight: 600;
+}
+
+.login-box svg {
+    width: 50px;
+    margin-bottom: 15px;
+}
+
+.login-box input {
+    height: 45px;
+}
